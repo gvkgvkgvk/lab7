@@ -1,1 +1,3 @@
-settings from branch main
+HEAD
+settings from branch main and a
+branch-a
